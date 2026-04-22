@@ -1,0 +1,33 @@
+<style>
+   
+    #changelog-window .window-content{
+        background-image: url(/assets/images/backgrounds/jwst-ascii.png);
+        font-family: Arial, sans-serif;
+        /* color: #2ddb2d; */
+        text-align: center;
+        margin: 0;
+        width: 12cm;
+        height: 6cm;
+    }
+    #changelog-window .window-content a {
+        color: #35bbd3;
+        text-decoration: none;
+        font-size: 1.5em;
+    }
+    #changelog-window .window-content a:hover {
+        color: #7a6df1;
+        text-decoration: underline;
+    }
+
+</style>
+
+<link rel="stylesheet" href="/assets/styles/markdown.css">
+
+<div class="markdown" >
+    <!-- will load the markdown content as the window opens -->
+    <div class="WEBSITE_VERSION"></div>
+
+    <div data-markdown="/assets/content/changelog-text.md"></div>
+
+    <div id="changelog-container" ></div>
+</div>

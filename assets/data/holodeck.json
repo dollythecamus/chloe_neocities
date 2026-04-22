@@ -1,0 +1,17 @@
+{
+    "buttons": [
+        {
+            "icon": "**",
+            "func": null,
+            "color":"lights"
+        }
+    ],
+    "windows": {
+        "holodeck-window": {
+            "title": "Holodeck Console",
+            "contentUrl": "holodeck-window.html",
+            "scriptUrl": "holodeck.js",
+            "start": true
+        }
+    }
+}

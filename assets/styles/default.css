@@ -1,0 +1,104 @@
+body, html, *{
+    margin: 0;
+    padding: 0;
+    font-family: 'something', monospace;
+}
+
+.background {
+    z-index: -5;
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    background-image: url(/assets/images/gif/dspiral2.gif);
+    background-repeat: repeat;
+    overflow: hidden;
+}
+
+.background.starry {
+    background-image: url(/assets/images/backgrounds/stars3.gif);
+    background-repeat: repeat;
+}
+
+/* header 
+    contains title of page sometimes*/
+
+header {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header .header-text {
+    padding: 0.5vh;
+    border-style: solid;
+    border-width: 1vh;
+}
+
+header h1 {
+    font-family: 'something', monospace;
+    font-size: 3vw;
+    text-shadow: 2px 2px 2px var(--colorDark1);
+    color: var(--color2);
+}
+
+header p {
+    font-family: 'something', monospace;
+    font-size: 0.9vw;
+    text-shadow: 2px 2px 2px var(--colorDark1);
+    color: var(--color2);
+}
+
+
+.grid_container {
+    justify-items: stretch;
+}
+
+
+.grid_container section.grid_item {
+    background-color: var(--color1);
+    border: 1px solid var(--colorDark1);
+    padding: 1rem;
+}
+
+/* footer 
+    contains version and author */
+
+footer {
+    position:absolute;
+    margin-right: 1vw;
+    bottom:0;
+    right:0
+}
+
+footer p {
+    text-shadow: 2px 2px 2px var(--colorDark1);
+}
+
+/* weird stuff */
+
+.tutorial {
+    display: none;
+}
+
+/* fonts */
+
+/* importing noto emoji font */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Emoji:wght@300..700&display=swap');
+
+
+@font-face {
+    font-family: 'something';
+    src: url('/assets/fonts/woff/texgyreadventor-regular.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'nothing';
+    src: url('/assets/fonts/woff/AdwaitaMono-Regular.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'anything';
+    src: url('/assets/fonts/woff/unifont.woff') format('woff');
+}

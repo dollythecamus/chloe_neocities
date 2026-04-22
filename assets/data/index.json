@@ -1,0 +1,62 @@
+{
+    "grids": {
+        "_main": "main_grid",
+        "main_grid": {
+            "position": ["200", "400"],
+            "size" : ["600px", "300px"],
+            "areas":[
+                "main",
+                "other"
+            ],
+            "area_template": [
+            "main main other other",
+            "main main . . "
+            ]
+        }
+    },
+    "buttons": [
+        {
+            "icon": "📃",
+            "func": "window:pages-window",
+            "color": "lights"
+        },
+        {
+            "icon": "✨",
+            "func": "function:randomColors",
+            "color": "lights"
+        },
+        {
+            "icon": "👁️",
+            "func": "function:gotoPage:/Personal/personal.html",
+            "color": "lights"
+        },
+        {
+            "icon": "1",
+            "func": "function:MessageSilly:these buttons hold power",
+            "color": "lights"
+        },
+        {
+            "icon": "2",
+            "func": "function:MessageSilly:buttons are one way to navigate this space",
+            "color": "lights"
+        },
+        {
+            "icon": "3",
+            "func": "function:MessageSilly:now you know. have fun!",
+            "color": "lights"
+        },
+        {
+            "icon": "0",
+            "func": null,
+            "color":"lights",
+            "position": "center-center"
+        }
+    ],
+    "windows": {
+        
+        "pages-window":{
+            "title": "Website Pages List",
+            "contentUrl": "pages-window.html"
+        }
+    }
+}

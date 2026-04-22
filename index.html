@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>not the eternal</title>
+  <link rel="stylesheet" href="/assets/styles/decorations.css" />
+  <link rel="stylesheet" href="/assets/styles/default.css" />
+  <link rel="stylesheet" href="/assets/styles/buttons.css" />
+  <link rel="stylesheet" href="/assets/styles/windows.css" />
+  <link rel="stylesheet" href="/assets/styles/colors.css" />
+  <link rel="stylesheet" href="/assets/styles/markdown.css" />
+  <link rel="stylesheet" href="/assets/styles/world.css" />
+
+  <link rel="icon" href="/assets/images/icon/CHL.png" type="image"/>
+</head>
+<body>
+  
+  <div class="background"></div>
+
+  <header>
+  </header>
+
+  <nav></nav> <!-- here will be loaded the navigation buttons -->
+  
+  <main id="main_grid" class="grid_container">
+  
+    <section class="grid_item main">
+      <h3>website to do list</h3>
+      <ul>
+        <li>remake everything. i didn't like how i changed it</li>
+      </ul>
+
+      <img src="/assets/images/gif/dancegirl2.gif" alt="animated girl dancing gif" style="margin: 1em;">
+
+    </section>
+    <section class="grid_item other">
+      <h3>hiii :) this is chloe's website</h3>
+      <p>portfolio, linktree, games, design experiments :3 </p>
+      <br>
+      <p>press that damn button</p>
+
+    </section>
+  </main> <!-- here will be the main page content -->
+  
+  <section id="floating-windows"></section> <!-- here will be loaded the floating windows. -->
+
+  <footer></footer>
+
+  <div id="decorations" class="decorations-container default-on">
+
+    <p class="decoration random-position colorful_0 float whacky-text decorated-text wiggly interactable erasable">click that button, it might surprise you.</p>
+    <p class="decoration random-position colorful_1 whacky-text decorated-text wiggly interactable erasable">click me too!</p>
+    <p class="decoration random-position colorful_2 silly-text spin decorated-text interactable erasable">you can drag the button around</p>
+
+    <p class="decoration random-position colorful_2 silly-text spin decorated-text">:3</p>
+
+  </div>
+
+  <script src="/assets/scripts/define-functions.js"></script>
+  <!-- data_file specifies the path of this page's functions, windows and layout. 
+      because I make it needlessly complicated for myself :p -->
+  <script> data_file = 'index.json'; </script>
+  
+  <script type="module" src="/assets/scripts/data.js"></script>
+  <script type="module" src="/assets/scripts/decoration.js"></script>
+  <script type="module" src="/assets/scripts/functions.js"></script>
+  <script type="module" src="/assets/scripts/windows.js"></script>
+  <script type="module" src="/assets/scripts/colors.js"></script>
+  <script type="module" src="/assets/scripts/buttons.js"></script>
+  <script type="module" src="/assets/scripts/markdown.js"></script>
+  <script type="module" src="/assets/scripts/world.js"></script>
+
+</body>
+</html>

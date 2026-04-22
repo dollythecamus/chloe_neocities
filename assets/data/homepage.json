@@ -1,0 +1,144 @@
+{
+    "grids": {
+        "_main": "main_grid",
+        "main_grid":{
+            "position": ["600", "400"],
+            "size": ["1600px", "1000px"],
+            "areas":[
+                "area_a",
+                "area_b",
+                "area_b2",
+                "area_c",
+                "area_d",
+                "area_e",
+                "footer"
+            ],
+            "area_template": [
+            ".       area_b  area_b   .       area_d",
+            ".       area_b  area_b   area_c  area_d",
+            "area_a  area_a  area_b2  area_c  area_d",
+            "area_a  area_a  area_b2  area_c  area_d",
+            ".       .       .        area_c  area_d",
+            ".       area_e  area_e   area_c  .",
+            ". . . . .",
+            ". . footer footer ."
+            ]
+        }
+    },
+    "buttons": [
+        {
+            "icon": "📃",
+            "func": "window:pages-window",
+            "color": "lights"
+        },
+        {
+            "icon": "📷",
+            "func": "window:stats-window",
+            "color": "darks"
+        },
+        {
+            "icon": "🎛️",
+            "func": "window:changelog-window",
+            "color": "darks"
+        },
+        {
+            "icon": "📺",
+            "func": "window:tech-window",
+            "color": "darks"
+        },
+        {
+            "icon": "🎨",
+            "func": "window:colors-window",
+            "color": "lights"
+        },
+        {
+            "icon": "✨",
+            "func": "function:randomColors",
+            "color": "lights"
+        },
+        {
+            "icon": "💟",
+            "func": "function:decorate",
+            "color": "lights"
+        },
+        {
+            "icon": "👁️",
+            "func": "function:gotoPage:/Personal/personal.html",
+            "color": "lights"
+        },
+        {
+            "icon": "🌌",
+            "func": "window:inventions-window",
+            "color": "lights"
+        },
+        {
+            "icon": "👄",
+            "func": "window:content-window",
+            "color": "lights"
+        },
+        {
+            "icon": "🧩",
+            "func": "function:MessageSilly:UwU",
+            "color": "lights"
+        },
+        {
+            "icon": "🤖",
+            "func": "window:nonsense-window",
+            "color": "lights"
+        },
+        {
+            "icon": "🏳️‍⚧️",
+            "func": "window:queer-window",
+            "color": "lights"
+        },
+        {
+            "icon": "~",
+            "func": null,
+            "color":"lights",
+            "position": "center-center"
+        }
+    ],
+    "windows": {
+        "content-window":{
+            "title": "stuff i want to tell you",
+            "contentUrl": "content-window.html",
+            "scriptUrl": "content.js"
+        },"pages-window":{
+            "title": "Website Pages List",
+            "contentUrl": "pages-window.html"
+        },"changelog-window":{
+            "title": "Website Changelog",
+            "contentUrl": "changelog-window.html",
+            "scriptUrl":"changelog.js"
+        },"nonsense-window":{
+            "title": "Nonsense",
+            "contentUrl": "nonsense-window.html",
+            "scriptUrl": "nonsense.js"
+        },
+        "tech-window":{
+            "title": "Tech",
+            "contentUrl": "tech-window.html"
+        },
+        "stats-window":{
+            "title": "Stats",
+            "contentUrl": "stats-window.html"
+        },
+        "colors-window":{
+            "title": "Colors",
+            "contentUrl": "colors-window.html",
+            "scriptUrl": "colors.js"
+        },
+        "personal-window":{
+            "title": "Personal",
+            "contentUrl": "personal-window.html"
+        },
+        "inventions-window":{
+            "title": "Inventions",
+            "contentUrl": "inventions-window.html"
+        },
+        "queer-window":{
+            "title": "Queer",
+            "contentUrl": "queer-window.html"
+        }
+    }
+}
